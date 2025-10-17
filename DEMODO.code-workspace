@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "DEMODO",
+			"path": "../../../OneDrive/Desktop/DEMODO"
+		},
+		{
+			"name": "FRONTEND",
+			"path": ".."
+		},
+		{
+			"name": "BAKENDS",
+			"path": "../../BAKENDS"
+		}
+	],
+	"settings": {}
+}
